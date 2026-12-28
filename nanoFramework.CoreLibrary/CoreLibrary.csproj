@@ -38,7 +38,8 @@
     <RepositoryUrl>https://github.com/nanoframework/CoreLibrary</RepositoryUrl>
     <Copyright>Copyright (c) .NET Foundation and Contributors</Copyright>
     <PackageTags>nanoFramework C# csharp netmf netnf nanoFramework.CoreLibrary</PackageTags>
-    <PackageDescription>This package includes the CoreLibrary assembly for .NET nanoFramework C# projects.&#xA;In case you don't need the System.Reflection API there is another NuGet package without this API.</PackageDescription>
+    <PackageDescription>This package includes the CoreLibrary assembly for .NET nanoFramework C# projects.
+In case you don't need the System.Reflection API there is another NuGet package without this API.</PackageDescription>
     <IncludeBuildOutput>false</IncludeBuildOutput>
     <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
   </PropertyGroup>
@@ -56,13 +57,10 @@
     <Compile Remove="System\Runtime\CompilerServices\IsVolatile.cs" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.404">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>build; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-    <PackageReference Include="Nerdbank.GitVersioning" Version="3.10.85">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>build; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
+    <None Remove="bin\Debug\netnano1.0\mscorlib.dll" />
+    <None Remove="bin\Debug\netnano1.0\mscorlib.pdb" />
+    <None Remove="bin\Debug\netnano1.0\mscorlib.pdbx" />
+    <None Remove="bin\Debug\netnano1.0\mscorlib.pe" />
+    <None Remove="bin\Debug\netnano1.0\mscorlib.xml" />
   </ItemGroup>
 </Project>
